@@ -65,7 +65,7 @@ const seedState = {
     { id: "t10", userId: "u-bia", type: "expense", categoryId: "c-saude", amount: 420, date: "2026-06-01", description: "Consultas" }
   ]
 };
-//
+
 let state = loadState();
 let draftTransaction = null;
 let selectedUserId = null;
@@ -74,11 +74,11 @@ let toastTimer = null;
 const app = document.querySelector("#app");
 const brl = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
 const dateFmt = new Intl.DateTimeFormat("pt-BR", { timeZone: "UTC" });
-
+// O código a seguir é responsável por gerenciar o estado da aplicação, renderizar as telas e lidar com as interações do usuário. Ele utiliza armazenamento local para persistência e manipula os dados de usuários, categorias e transações conforme as ações realizadas.
 function clone(value) {
   return JSON.parse(JSON.stringify(value));
 }
-
+// Carrega o estado salvo no localStorage ou retorna o estado inicial se não houver nada salvo ou se ocorrer um erro ao carregar.
 function loadState() {
   const saved = localStorage.getItem(STORAGE_KEY);
   if (!saved) return clone(seedState);
@@ -88,7 +88,7 @@ function loadState() {
     return clone(seedState);
   }
 }
-
+// Salva o estado atual no localStorage como uma string JSON.
 function saveState() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
 }

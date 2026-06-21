@@ -92,7 +92,7 @@ function loadState() {
 function saveState() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
 }
-
+// Gera um identificador único para novos registros, combinando um prefixo, o timestamp atual e uma parte aleatória.
 function id(prefix) {
   return `${prefix}-${Date.now()}-${Math.random().toString(16).slice(2)}`;
 }

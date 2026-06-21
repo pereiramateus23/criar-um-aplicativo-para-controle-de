@@ -1,0 +1,21 @@
+{
+  "name": "FluxoClaro - Controle financeiro",
+  "short_name": "FluxoClaro",
+  "description": "Controle pessoal de receitas e despesas com painel administrativo.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f7f2",
+  "theme_color": "#14796d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["finance", "productivity", "business"],
+  "lang": "pt-BR"
+}

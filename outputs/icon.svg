@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="FluxoClaro">
+  <rect width="512" height="512" rx="96" fill="#14796d"/>
+  <path d="M132 160h180c44 0 76 28 76 68 0 42-32 70-78 70H208v78h-76V160Zm76 60v22h93c15 0 24-4 24-14 0-7-5-8-22-8h-95Z" fill="#fff"/>
+  <path d="M208 326h171v50H208v-50Z" fill="#d8eee9"/>
+  <circle cx="384" cy="164" r="34" fill="#39a789"/>
+</svg>
